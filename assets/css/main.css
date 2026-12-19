@@ -1884,7 +1884,7 @@ repeat;
 		#about .text-content {
 			order: 0;
 			width: 100%;
-			margin-bottom: 2rem;
+			margin-bottom: 2rem !important;
 		}
 	
 
@@ -1894,6 +1894,7 @@ repeat;
 			height: auto;
 			aspect-ratio: 1 / 1;
 			object-fit: cover;
+			margin-top: 2rem;
 		}
 	
 		#about .icons {
