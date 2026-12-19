@@ -1845,7 +1845,8 @@ repeat;
 		left: 1rem;
 		z-index: 1000;
 		opacity: 1;
-		transition: opacity 0.325s ease-in-out, visibility 0.325s, position 0.325s ease-in-out;
+		transition: opacity 0.325s ease-in-out, visibility 0.325s, transform 2s ease-in-out;
+		transform: translateY(-100);
 		
 		
 	}
@@ -1865,51 +1866,55 @@ repeat;
 
 	@media screen and (max-width: 736px) {
 
-
+		#about,
+		#about .container,
+		#about .text-content,
+		#about .icons {
+			position: static !important;
+			float: none !important;
+			transform: none !important;
+			height: auto !important;
+			min-height: 0 !important;
+			max-height: none !important;
+			overflow: visible !important;
+		}
+	
 		#about > .container {
 			display: flex !important;
 			flex-direction: column;
 			align-items: center;
 			text-align: center;
-			margin-bottom: 4rem;
+			width: 100%;
+			margin: 0 0 4rem !important;
 		}
-	
 	
 		#about > .container > .container,
 		#about > .container > .text-content {
 			display: contents !important;
 		}
 	
-
-		#about > .container h3 {
-			order: 1;
-			width: 100%;
-			margin: 0 0 1.5rem;
-		}
+		#about h3 { order: 1; width: 100%; margin: 0 0 1.5rem; }
 	
-
-		#about > .container img {
+		#about img {
 			order: 2;
+			position: static !important;
 			display: block;
 			width: 55%;
 			max-width: 220px;
-			height: auto;
+			height: auto !important;
 			aspect-ratio: 1 / 1;
 			object-fit: cover;
 			margin: 0 auto 1.5rem;
 		}
 	
+		#about .text-content p { order: 3; width: 100%; margin: 0 0 1.5rem; }
 	
-		#about > .container .text-content p {
-			order: 3;
-			width: 100%;
-			margin: 0 0 1.5rem;
-		}
-	
+		#about .icons { order: 4; justify-content: center; margin: 0; padding: 0; }
 
-		#about > .container .icons {
-			order: 4;
-			justify-content: center;
-			margin: 0;
+		#header img {
+			display: block;
+			margin-top: -0.5rem !important;
+			margin-left: 0.125rem !important;
+			float: none !important;
 		}
 	}
