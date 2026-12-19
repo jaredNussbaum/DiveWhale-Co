@@ -1839,3 +1839,71 @@ repeat;
 		transform: scale(0.95);
 	}
 
+	.home-button {
+		position: fixed;
+		top: 1rem;
+		left: 1rem;
+		z-index: 1000;
+		opacity: 1;
+		transition: opacity 0.325s ease-in-out, visibility 0.325s;
+	}
+	
+
+	body.is-article-visible .home-button {
+		opacity: 0;
+		visibility: hidden;
+		pointer-events: none;
+	}
+
+	body.is-preload .home-button {
+		opacity: 0;
+	}
+
+
+
+	@media screen and (max-width: 736px) {
+
+
+		#about .container {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			text-align: center;
+			margin-bottom: 2.5rem;
+		}
+	
+
+		#about .container > .container {
+			order: -1;
+			margin-bottom: 1rem !important;
+			width: 100%;
+			align-items: center;
+		}
+	
+		#about .text-content {
+			order: 0;
+			width: 100%;
+		}
+	
+
+		#about .container img {
+			width: 55%;
+			max-width: 220px;
+			height: auto;
+			aspect-ratio: 1 / 1;
+			object-fit: cover;
+		}
+	
+		#about .icons {
+			justify-content: center;
+			margin-top: 0.75rem;
+		}
+	
+		#about h3 {
+			margin-bottom: 0.5rem;
+		}
+	}
+	
+
+
+
